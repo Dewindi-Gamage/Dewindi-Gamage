@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./logo.webp" width="150" height="150" alt="Dewindi Developer Logo"/>
+<img src="./logo.avif" width="150" height="150" alt="Dewindi Developer Logo"/>
 
 <h1>Hi 👋, I'm Dewindi Gamage</h1>
 
@@ -27,7 +27,7 @@
 
 <td width="50%" align="center" valign="middle">
 
-<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology and Electronics" width="100%"/>
+<img src="background.jpg" alt="Technology and Electronics" width="100%"/>
 
 </td>
 </tr>
